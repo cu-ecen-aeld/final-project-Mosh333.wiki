@@ -1,2 +1,0 @@
-
-# Buildroot Advance Emulator Console
