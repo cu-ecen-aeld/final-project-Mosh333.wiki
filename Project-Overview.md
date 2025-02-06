@@ -1,15 +1,16 @@
-Welcome to the final-project-Mosh333 wiki!
-
-Buildroot Advance Emulator Console
 
 
 TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
 
+# Buildroot Advance Emulator Console
+
 # Overview
+
+<hr>
 TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+Buildroot
 
 # Hardware Platform
 TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
