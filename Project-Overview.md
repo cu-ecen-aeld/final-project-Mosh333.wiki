@@ -16,7 +16,10 @@ TBD: Add your project overview, including goals and motivation. Include at least
 
 This project will be completed individually.
 
-### Target Build System
+### Project Diagram
+![ecea_5307_project_diagram drawio](https://github.com/user-attachments/assets/f8c93a7d-e04d-49b7-830c-b5e587af7dd0)
+
+
 
 # Target Build System
 Buildroot
