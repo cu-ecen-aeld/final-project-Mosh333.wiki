@@ -6,8 +6,17 @@ TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to
 
 # Overview
 
-<hr>
 TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+
+* The goal of this project is to develop a full [Game Boy Advance](https://en.wikipedia.org/wiki/Game_Boy_Advance) console gaming experience on the Raspberry Pi 3B+ platform
+* The display will be a 21.5 inch, 1080p HDMI monitor with a built-in speaker
+* The controller will be a [8BitDo Ultimate C 2.4G Wireless Controller](https://www.8bitdo.com/ultimate-c-2.4g-wireless-controller/), which is compatible with Windows, Android, and Raspberry Pi
+
+<hr>
+
+This project will be completed individually.
+
+### Target Build System
 
 # Target Build System
 Buildroot
@@ -39,7 +48,7 @@ ApplicationX code will be hosted in in a repository at [TBD]
 We request X additional repositories for application Y and Z.
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+See [Schedule](https://github.com/cu-ecen-aeld/final-project-Mosh333/wiki/Final-Project-Assignment-Schedule)
 
 
 
