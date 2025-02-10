@@ -11,6 +11,7 @@ TBD: Add your project overview, including goals and motivation. Include at least
 * The goal of this project is to develop a full [Game Boy Advance](https://en.wikipedia.org/wiki/Game_Boy_Advance) console gaming experience on the Raspberry Pi 3B+ platform
 * The display will be a 21.5 inch, 1080p HDMI monitor with a built-in speaker
 * The controller will be a [8BitDo Ultimate C 2.4G Wireless Controller](https://www.8bitdo.com/ultimate-c-2.4g-wireless-controller/), which is compatible with Windows, Android, and Raspberry Pi
+* A standard keyboard and mouse will be used to navigate and configure the system
 
 <hr>
 
@@ -73,11 +74,24 @@ TBD: Detail any portion of the project leveraged from other coursework or using 
 # Source Code Organization
 TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+Buildroot Repository will be hosted at the [final project code repo](https://github.com/cu-ecen-aeld/final-project-Mosh333).
 
-ApplicationX code will be hosted in in a repository at [TBD]
+Application code will also be hosted in the [final project code repo](https://github.com/cu-ecen-aeld/final-project-Mosh333)
 
-We request X additional repositories for application Y and Z.
+All project components will be hosted in a **single GitHub repository** for simplicity.
+
+- **Buildroot Configuration, Custom Packages, UI Code, and Scripts** will be maintained in:
+  - **GitHub Repository**: [Insert Your Repo Link Here]
+
+- **No additional repositories are required** since all aspects of the system (Buildroot config, emulator integration, and UI) will be contained in one structured repository.
+
+The repository will include:
+- **Buildroot configuration and patches**
+- **mGBA integration as a custom Buildroot package**
+- **UI source code (SDL2-based or PyGame)**
+- **Custom scripts for launching games, managing saves, and handling input**
+- **Startup scripts for auto-launching the menu before starting the emulator**
+
 
 # Schedule Page
 See [Schedule](https://github.com/cu-ecen-aeld/final-project-Mosh333/wiki/Final-Project-Assignment-Schedule)
