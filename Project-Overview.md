@@ -1,8 +1,8 @@
+# Buildroot Gameboy Advance Emulator Console
 
-
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
-# Buildroot Advance Emulator Console
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1e37ea69-7f83-4bc4-889a-0cbf451a9b58" width="400">
+</p>
 
 # Overview
 
@@ -26,11 +26,9 @@ This project will be completed individually.
 Buildroot
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
-
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
-
 This project will utilize a Raspberry Pi 3 B+ since it was available on hand and due to its compatibility with Buildroot and since it has Wifi built-in. It will interface with an 8BitDo Ultimate C 2.4G Wireless Controller and the Raspberry Pi will be hooked up to a 1080p monitor with built-in speaker via HDMI.
+
+See [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms) for a list of supported hardware.
 
 
 # Open Source Projects Used
@@ -69,14 +67,11 @@ TBD: Mention any content covered in previous assignments, lectures, or book sect
 TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+No components from previous coursework or assignments are directly leveraged in this project.
 
 # Source Code Organization
-TBD: Modify the content below:
 
-Buildroot Repository will be hosted at the [final project code repo](https://github.com/cu-ecen-aeld/final-project-Mosh333).
-
-Application code will also be hosted in the [final project code repo](https://github.com/cu-ecen-aeld/final-project-Mosh333)
+Buildroot Repository and the application code will be hosted at the [final project code repo](https://github.com/cu-ecen-aeld/final-project-Mosh333).
 
 All project components will be hosted in a **single GitHub repository** for simplicity.
 
@@ -95,13 +90,6 @@ The repository will include:
 
 # Schedule Page
 See [Schedule](https://github.com/cu-ecen-aeld/final-project-Mosh333/wiki/Final-Project-Assignment-Schedule)
-
-
-
-
-
-
-
 
 
 
