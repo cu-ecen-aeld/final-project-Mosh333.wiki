@@ -129,7 +129,7 @@ Buildroot Repository and the application code will be hosted at the [final proje
 All project components will be hosted in a **single GitHub repository** for simplicity.
 
 - **Buildroot Configuration, Custom Packages, UI Code, and Scripts** will be maintained in:
-  - **GitHub Repository**: [Final Project Repo](https://github.com/cu-ecen-aeld/final-project-Mosh333)]
+  - **GitHub Repository**: [Final Project Repo(https://github.com/cu-ecen-aeld/final-project-Mosh333)]
 
 - **No additional repositories are required** since all aspects of the system (Buildroot config, emulator integration, and UI) will be contained in one structured repository.
 
