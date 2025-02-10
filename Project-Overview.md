@@ -29,8 +29,37 @@ TBD: Mention hardware platform you plan to use. Include additional detail about 
 
 TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
 
+This project will utilize a Raspberry Pi 3 B+ since it was available on hand and due to its compatibility with Buildroot and since it has Wifi built-in. It will interface with an 8BitDo Ultimate C 2.4G Wireless Controller and the Raspberry Pi will be hooked up to a 1080p monitor with built-in speaker via HDMI.
+
+
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+
+This project will utilize the following open-source projects beyond the base Buildroot packages:
+
+1. **mGBA** – Game Boy Advance Emulator  
+   - **Repository**: [https://github.com/mgba-emu/mgba](https://github.com/mgba-emu/mgba)  
+   - **Purpose**: Runs GBA games on Raspberry Pi.  
+   - **License**: MPL-2.0  
+
+2. **SDL2** – Graphics & Input Handling  
+   - **Repository**: [https://github.com/libsdl-org/SDL](https://github.com/libsdl-org/SDL)  
+   - **Purpose**: Handles UI rendering and controller input for game selection menu.  
+   - **License**: zlib  
+
+3. **ffmpeg** *(Optional)* – Multimedia Framework  
+   - **Repository**: [https://github.com/FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg)  
+   - **Purpose**: Plays GBA boot animation before emulator startup.  
+   - **License**: LGPL-2.1 / GPL-2.0  
+
+4. **wpa_supplicant** – WiFi Management  
+   - **Repository**: [https://w1.fi/wpa_supplicant/](https://w1.fi/wpa_supplicant/)  
+   - **Purpose**: Allows Raspberry Pi to connect to WiFi networks.  
+   - **License**: BSD  
+
+5. **evdev & libinput** – Controller Input Handling  
+   - **Repository**: [https://gitlab.freedesktop.org/libinput/libinput](https://gitlab.freedesktop.org/libinput/libinput)  
+   - **Purpose**: Ensures 8BitDo Ultimate C controller is detected and usable in UI & emulator.  
+   - **License**: MIT
 
 # Previously Discussed Content
 TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
