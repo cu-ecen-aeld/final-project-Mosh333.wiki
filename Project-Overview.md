@@ -5,8 +5,7 @@
 </p>
 
 # Overview
-
-TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+During my childhood, I spent countless hours playing Game Boy Advance games, and I believe this project offers a unique opportunity to showcase Buildroot's ability to create a custom embedded Linux OS for Game Boy Advance emulation—while also making full use of the Raspberry Pi hardware I have on hand!
 
 * The goal of this project is to develop a full [Game Boy Advance](https://en.wikipedia.org/wiki/Game_Boy_Advance) console gaming experience on the Raspberry Pi 3B+ platform
 * The display will be a 21.5 inch, 1080p HDMI monitor with a built-in speaker
@@ -61,10 +60,64 @@ This project will utilize the following open-source projects beyond the base Bui
    - **License**: MIT
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+This project builds upon several topics covered in lectures and previous assignments, including:
+
+- **Buildroot Configuration and Customization**  
+  - Previously discussed as part of assignments involving embedded Linux build systems.
+  - Used here to configure and build a custom **Raspberry Pi 3B+ OS** for running the emulator.
+
+- **Cross-Compilation and Toolchains**  
+  - Covered in past coursework, essential for building software like **mGBA** and SDL2 for an embedded system.
+
+- **Device Drivers and Input Handling (evdev & udev)**  
+  - Explored in assignments related to embedded hardware interactions.
+  - Used in this project to support **8BitDo Ultimate C controller integration**.
+
+- **Networking and Wireless Connectivity**  
+  - Discussed in lectures related to **wpa_supplicant and DHCP**.
+  - Implemented in this project to enable **WiFi connectivity on Raspberry Pi 3B+**.
+
+- **Filesystem Layout and Boot Processes**  
+  - Explored in coursework on embedded Linux bootloader and system startup.
+  - Applied here to **auto-launch the UI menu at boot** and streamline the user experience.
+
+
+
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+This project extends beyond previously covered coursework by incorporating new topics:
+
+### **New Topics Previously Discussed in Class but Not in Assignments**
+- **Adding Custom Buildroot Packages**
+  - Although we discussed Buildroot configurations, this project requires creating a **custom mGBA Buildroot package**.
+  
+- **Integrating an Emulator in an Embedded Linux Environment**
+  - While we learned about cross-compiling applications, we did not specifically cover **porting emulators to embedded systems**.
+
+- **Using SDL2 for UI Design and Development**
+  - SDL2 in relation to graphics programming was **not used in prior assignments for UI development**.
+  - This project will aim to develop a basic **full SDL2-based menu for ROM selection and emulator launching** and possibly more depending on the complexity.
+
+
+### **Completely New Topics Not Discussed in Class**
+- **Basic Buildroot Configuration for Gaming**  
+  - Focus on **removing unnecessary components** to keep the system lightweight.  
+  - Explore possible **kernel parameter tweaks** that may improve responsiveness.  
+  - Aim to achieve **smooth gameplay performance on Raspberry Pi 3B+** without excessive modifications.
+
+- **Controller Integration for an Embedded System**
+  - Covers detecting, mapping, and testing **8BitDo Ultimate C controller input via evdev and SDL2**.
+
+- **Automating a Custom Boot Sequence**
+  - Implementing a **pre-launch GBA boot animation** before starting the emulator.
+
+- **Game ROM and Save File Management**
+  - Allowing users to **select ROMs, manage save files, and apply cheat codes** from within the UI.
+
+- **Using wpa_supplicant for Dynamic WiFi Setup**
+  - Setting up **WiFi connectivity in a Buildroot-based system** for downloading ROMs and save files.
+
+These additions push the project beyond previously discussed coursework, making it a more complete and polished embedded Linux system.
 
 # Shared Material
 No components from previous coursework or assignments are directly leveraged in this project.
