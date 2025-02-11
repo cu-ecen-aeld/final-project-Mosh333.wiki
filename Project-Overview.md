@@ -142,7 +142,7 @@ The repository will include:
 
 
 # Schedule Page
-See [Schedule](https://github.com/cu-ecen-aeld/final-project-Mosh333/wiki/Final-Project-Assignment-Schedule)
+See [Schedule](https://github.com/users/Mosh333/projects/1/views/1)
 
 
 
