@@ -15,7 +15,6 @@ During my childhood, I spent countless hours playing Game Boy Advance games, and
 
 <hr>
 
-This project will be completed individually.
 
 ### Project Diagram
 <!-- ![ecea_5307_project_diagram drawio](https://github.com/user-attachments/assets/f8c93a7d-e04d-49b7-830c-b5e587af7dd0) -->
@@ -26,7 +25,7 @@ This project will be completed individually.
 Buildroot
 
 # Hardware Platform
-This project will utilize a Raspberry Pi 3 B+ since it was available on hand and due to its compatibility with Buildroot and since it has Wifi built-in. It will interface with an 8BitDo Ultimate C 2.4G Wireless Controller and the Raspberry Pi will be hooked up to a 1080p monitor with built-in speaker via HDMI.
+This project will utilize a Raspberry Pi 3 B+ since it was available on hand and due to its compatibility with Buildroot and since it has Wifi built-in. It will interface with an 8BitDo Ultimate C 2.4G Wireless Controller and the Raspberry Pi will be hooked up to a 1080p monitor with built-in speakers via HDMI.
 
 See [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms) for a list of supported hardware.
 
@@ -141,6 +140,8 @@ The repository will include:
 - **Custom scripts for launching games, managing saves, and handling input**
 - **Startup scripts for auto-launching the menu before starting the emulator**
 
+# Team Members
+N/A (This project will be completed individually by Moshiur/Mosh333)
 
 # Schedule Page
 See [Schedule](https://github.com/users/Mosh333/projects/1/views/1)
