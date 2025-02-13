@@ -4,6 +4,7 @@
   <img src="https://github.com/user-attachments/assets/1e37ea69-7f83-4bc4-889a-0cbf451a9b58" width="400">
 </p>
 
+
 # Overview
 During my childhood, I spent countless hours playing Game Boy Advance games, and I believe this project offers a unique opportunity to showcase Buildroot's ability to create a custom embedded Linux OS for Game Boy Advance emulation—while also making full use of the Raspberry Pi hardware I have on hand!
 
@@ -17,8 +18,8 @@ During my childhood, I spent countless hours playing Game Boy Advance games, and
 This project will be completed individually.
 
 ### Project Diagram
-![ecea_5307_project_diagram drawio](https://github.com/user-attachments/assets/f8c93a7d-e04d-49b7-830c-b5e587af7dd0)
-
+<!-- ![ecea_5307_project_diagram drawio](https://github.com/user-attachments/assets/f8c93a7d-e04d-49b7-830c-b5e587af7dd0) -->
+![ecea_5307_project_diagram drawio](https://github.com/user-attachments/assets/f70daa91-8ae8-4542-be66-f78c50a78858)
 
 
 # Target Build System
