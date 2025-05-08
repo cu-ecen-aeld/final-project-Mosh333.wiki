@@ -19,7 +19,7 @@ My most difficult challenge when implementing this project were:
 * Linux issues require a lot of patience to troubleshoot since more errors and issues are usually silent
 
 ## Lessons Learned
-The most important topics I learned from this project were:
+The most important lessons I learned from this project were:
 * Lesson 1: Linux is hard. Developing on Linux, for Linux is very hard.
 * Lesson 2: Much better understanding of Buildroot projects now.
 * Lesson 3: Debugging embedded systems is a full-stack challenge.
