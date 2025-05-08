@@ -7,7 +7,7 @@ See https://drive.google.com/file/d/1D5Rqd_RAQGjuQG3ShQpCaAnRoBiaKwa9/view?usp=s
 The video demonstrates:
 * The console UI
 * The features implemented in the project (`Play`, `Download`, `Background` and `Quit`/`Poweroff`)
-* How to SSH into the Pi to troubleshoot and do dev work (ssh ubuntu@<ip> with password of `root`)
+* How to SSH into the Pi to troubleshoot and do dev work (ssh `root@<ip>` with password of `root`)
 
 ## Challenges
 My most difficult challenge when implementing this project were:
@@ -21,7 +21,7 @@ My most difficult challenge when implementing this project were:
 ## Lessons Learned
 The most important lessons I learned from this project were:
 * Lesson 1: Linux is hard. Developing on Linux, for Linux is very hard.
-* Lesson 2: Much better understanding of Buildroot projects now.
+* Lesson 2: I gained a much deeper understanding of how Buildroot projects are structured and configured.
 * Lesson 3: Debugging embedded systems is a full-stack challenge.
 * Lesson 4: Embedded UI development taught me valuable skills in Qt and SDL.
 * Lesson 5: I learned how to work smarter, not harder. Balance complexity with speed.
