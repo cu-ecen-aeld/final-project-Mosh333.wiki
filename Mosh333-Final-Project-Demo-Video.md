@@ -25,4 +25,5 @@ The most important lessons I learned from this project were:
 * Lesson 3: Debugging embedded systems is a full-stack challenge.
 * Lesson 4: Embedded UI development taught me valuable skills in Qt and SDL.
 * Lesson 5: I learned how to work smarter, not harder. Balance complexity with speed.
+* Lesson 6: I learned how to build high-quality solutions on the Raspberry Pi using Buildroot. After completing this course, I feel confident I can build almost any reasonable embedded system.
 
