@@ -10,7 +10,7 @@ The video demonstrates:
 * How to SSH into the Pi to troubleshoot and do dev work (ssh `root@<ip>` with password of `root`)
 
 ## Challenges
-My most difficult challenge when implementing this project were:
+My most difficult challenges when implementing this project were:
 * Getting `mgba-qt` compiled and running on Raspberry Pi 3B+
 * Getting the necessary video and sound drivers configured using `make linux-menuconfig`
 * Ad-hoc configuration to make the console experience smooth (many different parts of the stack required adjustments to make everything work)
