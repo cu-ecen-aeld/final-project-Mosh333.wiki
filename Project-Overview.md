@@ -32,32 +32,94 @@ See [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/S
 
 # Open Source Projects Used
 
+For a complete list of open source projects used, please look at the [menuconfig file](https://github.com/cu-ecen-aeld/final-project-Mosh333/blob/main/board/gba_emulator/configs/gba_emulator_custom_defconfig_final) and [linux-menuconfig file](https://github.com/cu-ecen-aeld/final-project-Mosh333/blob/main/board/gba_emulator/linux.config) for all open source software used to complete this project.
+
 This project will utilize the following open-source projects beyond the base Buildroot packages:
 
 1. **mGBA** – Game Boy Advance Emulator  
    - **Repository**: [https://github.com/mgba-emu/mgba](https://github.com/mgba-emu/mgba)  
    - **Purpose**: Runs GBA games on Raspberry Pi.  
-   - **License**: MPL-2.0  
+   - **License**: MPL-2.0
 
-2. **SDL2** – Graphics & Input Handling  
+2. **Qt5** – Cross-platform Application and UI Framework
+   - **Repository**: [https://github.com/qt/qt5](https://github.com/qt/qt5)
+   - **Purpose**: Provides libraries and tools for building GUI and non-GUI applications across platforms like Linux, Windows, and macOS.
+   - **License**: LGPL-3.0 or GPL-2.0 (with commercial licensing available)  
+
+3. **SDL2** – Graphics & Input Handling  
    - **Repository**: [https://github.com/libsdl-org/SDL](https://github.com/libsdl-org/SDL)  
    - **Purpose**: Handles UI rendering and controller input for game selection menu.  
    - **License**: zlib  
 
-3. **ffmpeg** *(Optional)* – Multimedia Framework  
+4. **ffmpeg** *(Optional)* – Multimedia Framework  
    - **Repository**: [https://github.com/FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg)  
    - **Purpose**: Plays GBA boot animation before emulator startup.  
    - **License**: LGPL-2.1 / GPL-2.0  
 
-4. **wpa_supplicant** – WiFi Management  
+5. **wpa_supplicant** – WiFi Management  
    - **Repository**: [https://w1.fi/wpa_supplicant/](https://w1.fi/wpa_supplicant/)  
    - **Purpose**: Allows Raspberry Pi to connect to WiFi networks.  
    - **License**: BSD  
 
-5. **evdev & libinput** – Controller Input Handling  
+6. **evdev & libinput** – Controller Input Handling  
    - **Repository**: [https://gitlab.freedesktop.org/libinput/libinput](https://gitlab.freedesktop.org/libinput/libinput)  
    - **Purpose**: Ensures 8BitDo Ultimate C controller is detected and usable in UI & emulator.  
    - **License**: MIT
+
+Edit:
+
+Additional open source software packages used include:
+### 🎮 Audio & Multimedia
+
+- **ALSA Utilities** – Command-line tools for configuring and testing audio  
+  - **License**: GPL-2.0  
+  - **Purpose**: Enables sound testing and setup (e.g., `alsamixer`, `aplay`, `speaker-test`)
+
+- **ALSA Library (`alsa-lib`)**  
+  - **License**: LGPL-2.1  
+  - **Purpose**: Provides audio playback support for Qt5Multimedia and SDL2
+
+### 🎨 Graphics / GUI Stack
+
+- **Mesa3D**  
+  - **License**: MIT  
+  - **Purpose**: Provides OpenGL and OpenGL ES support for Qt5 and X11 applications on Raspberry Pi  
+  - **Drivers used**: `swrast`, `vc4`
+
+- **X.Org X11 Server & Libraries**  
+  - **License**: MIT  
+  - **Purpose**: Full X11 server stack for Qt5/X11 backend  
+  - **Includes**: `libX11`, `libxcb`, `xf86-video-fbturbo`, `xf86-input-evdev`, and more
+
+- **DejaVu Fonts**  
+  - **License**: Bitstream Vera / Public domain  
+  - **Purpose**: Default font support for Qt5 GUI rendering
+
+### 🎮 Controller & Input
+
+- **eudev**  
+  - **License**: LGPL-2.1  
+  - **Purpose**: Provides dynamic device management (udev-compatible) to detect plugged-in controllers
+
+- **evtest**  
+  - **License**: GPL-2.0  
+  - **Purpose**: Used for debugging `evdev` controller input events
+
+### 🧰 Filesystem & Compression
+
+- **e2fsprogs**  
+  - **License**: GPL-2.0  
+  - **Purpose**: Tools like `resize2fs`, `fsck` for EXT4 root filesystem maintenance
+
+- **minizip / zlib / libzip / zziplib**  
+  - **License**: zlib / BSD-like  
+  - **Purpose**: File compression/decompression libraries, useful for handling compressed resources or save states
+
+### Firmware
+
+- **Raspberry Pi Firmware (`rpi-firmware`)**  
+  - **License**: Various (nonfree blobs + BSD-licensed bootloader tools)  
+  - **Purpose**: Enables booting and peripheral support (Bluetooth, Wi-Fi) on RPi 3B+
 
 # Previously Discussed Content
 This project builds upon several topics covered in lectures and previous assignments, including:
@@ -94,9 +156,9 @@ This project extends beyond previously covered coursework by incorporating new t
 - **Integrating an Emulator in an Embedded Linux Environment**
   - While we learned about cross-compiling applications, we did not specifically cover **porting emulators to embedded systems**.
 
-- **Using SDL2 for UI Design and Development**
-  - SDL2 in relation to graphics programming was **not used in prior assignments for UI development**.
-  - This project will aim to develop a basic **full SDL2-based menu for ROM selection and emulator launching** and possibly more depending on the complexity.
+- **Using SDL2/Qt5 for UI Design and Development**
+  - SDL2/Qt5 in relation to UI/graphics programming was **not used in prior assignments for UI development**.
+  - This project will aim to develop a basic **full SDL2/Qt5-based menu for ROM selection and emulator launching** and possibly more depending on the complexity.
 
 
 ### **Completely New Topics Not Discussed in Class**
@@ -136,7 +198,7 @@ All project components will be hosted in a **single GitHub repository** for simp
 The repository will include:
 - **Buildroot configuration and patches**
 - **mGBA integration as a custom Buildroot package**
-- **UI source code (SDL2-based or PyGame)**
+- **UI source code (SDL2/QT5-based or PyGame)**
 - **Custom scripts for launching games, managing saves, and handling input**
 - **Startup scripts for auto-launching the menu before starting the emulator**
 
@@ -147,7 +209,7 @@ N/A (This project will be completed individually by Moshiur/Mosh333)
 See [Schedule](https://github.com/users/Mosh333/projects/1/views/1) and [Schedule Wiki](https://github.com/cu-ecen-aeld/final-project-Mosh333/wiki/Final-Project-Schedule#project-backlog).
 
 ## Blockers Identified
-At the outset of the project, no blocking issues have been identified based on the initial scoping. As implementation progresses, any blockers will be documented and managed accordingly. The project is intentionally structured so that the bulk of the work is completed in the first sprint, with subsequent sprints dedicated to refinement and final adjustments. This approach ensures a smooth development process with a strong risk management strategy.
+At the outset of the project, **no blocking issues** have been identified based on the initial scoping. As implementation progresses, any blockers will be documented and managed accordingly. The project is intentionally structured so that the bulk of the work is completed in the first sprint, with subsequent sprints dedicated to refinement and final adjustments. This approach ensures a smooth development process with a strong risk management strategy.
 
 
 
